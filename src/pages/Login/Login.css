@@ -1,0 +1,196 @@
+.login-page {
+  min-height: calc(100vh - 82px);
+
+  width: min(1280px, 92%);
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  align-items: center;
+
+  gap: 80px;
+}
+
+/* CARD */
+
+.login-card {
+  max-width: 500px;
+
+  padding: 50px 0;
+}
+
+.login-brand {
+  margin-bottom: 80px;
+
+  color: #171717;
+
+  font-size: 1.8rem;
+  font-weight: 900;
+
+  letter-spacing: -1.5px;
+}
+
+.login-brand span {
+  color: #e4572e;
+}
+
+.login-eyebrow {
+  display: block;
+
+  margin-bottom: 18px;
+
+  color: #e4572e;
+
+  font-size: 0.7rem;
+  font-weight: 900;
+
+  letter-spacing: 3px;
+}
+
+.login-card h1 {
+  margin-bottom: 25px;
+
+  color: #171717;
+
+  font-size: clamp(3.2rem, 6vw, 5.5rem);
+  line-height: 0.88;
+
+  letter-spacing: -5px;
+}
+
+.login-description {
+  max-width: 400px;
+
+  margin-bottom: 35px;
+
+  color: #81776e;
+
+  line-height: 1.7;
+}
+
+/* BUTTON */
+
+.guest-login-button {
+  width: min(100%, 400px);
+
+  padding: 19px 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border: none;
+
+  background: #171717;
+  color: #ffffff;
+
+  font-size: 0.8rem;
+  font-weight: 900;
+
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.guest-login-button:hover {
+  background: #e4572e;
+
+  transform: translateY(-2px);
+}
+
+.guest-login-button span {
+  font-size: 1.3rem;
+}
+
+.guest-note {
+  margin-top: 14px;
+
+  color: #9a9188;
+
+  font-size: 0.7rem;
+}
+
+/* DECORATION */
+
+.login-decoration {
+  position: relative;
+
+  height: 550px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background: #ebe7e1;
+}
+
+.login-circle {
+  width: 390px;
+  height: 390px;
+
+  border-radius: 50%;
+
+  background: #d9b89c;
+}
+
+.login-label {
+  position: absolute;
+
+  padding: 30px;
+
+  background: #e4572e;
+  color: white;
+
+  font-size: 2rem;
+  font-weight: 900;
+
+  line-height: 0.9;
+
+  transform: rotate(-8deg);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .login-page {
+    grid-template-columns: 1fr;
+
+    padding: 50px 0 80px;
+  }
+
+  .login-card {
+    max-width: none;
+
+    text-align: center;
+  }
+
+  .login-brand {
+    margin-bottom: 50px;
+  }
+
+  .login-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .guest-login-button {
+    margin: auto;
+  }
+
+  .login-decoration {
+    height: 350px;
+  }
+
+  .login-circle {
+    width: 260px;
+    height: 260px;
+  }
+}

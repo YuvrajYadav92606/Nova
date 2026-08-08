@@ -1,0 +1,285 @@
+
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  width: 100%;
+
+  background: #f5f1eb;
+
+  border-bottom: 1px solid #ded7ce;
+}
+
+
+
+
+.navbar-container {
+  width: min(1280px, 92%);
+  min-height: 82px;
+
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 40px;
+}
+
+
+
+
+.navbar-brand {
+  flex-shrink: 0;
+
+  color: #171717;
+
+  font-size: 1.8rem;
+  font-weight: 900;
+
+  line-height: 1;
+
+  letter-spacing: -1.5px;
+
+  text-decoration: none;
+}
+
+.navbar-brand span {
+  color: #e4572e;
+}
+
+
+
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+
+  gap: 35px;
+
+  margin-left: auto;
+}
+
+.navbar-link {
+  position: relative;
+
+  padding: 8px 0;
+
+  color: #81776e;
+
+  font-size: 0.75rem;
+  font-weight: 800;
+
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.navbar-link:hover {
+  color: #171717;
+}
+
+.navbar-link.active {
+  color: #171717;
+}
+
+
+/* Active underline */
+
+.navbar-link.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  height: 2px;
+
+  background: #e4572e;
+}
+
+
+
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 22px;
+
+  flex-shrink: 0;
+}
+
+
+
+
+.navbar-login,
+.navbar-login-button {
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color: #171717;
+
+  font-family: inherit;
+
+  font-size: 0.72rem;
+  font-weight: 900;
+
+  text-transform: uppercase;
+  letter-spacing: 1.3px;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition: color 0.2s ease;
+}
+
+.navbar-login:hover,
+.navbar-login-button:hover {
+  color: #e4572e;
+}
+
+
+
+
+.navbar-cart {
+  min-width: 86px;
+  height: 42px;
+
+  padding: 0 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  background: #171717;
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.navbar-cart:hover {
+  background: #e4572e;
+
+  transform: translateY(-1px);
+}
+
+
+/* Cart text */
+
+.cart-label {
+  font-size: 0.7rem;
+  font-weight: 900;
+
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+
+
+.cart-badge {
+  min-width: 21px;
+  height: 21px;
+
+  padding: 0 5px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #e4572e;
+  color: #ffffff;
+
+  font-size: 0.65rem;
+  font-weight: 900;
+}
+
+
+
+
+@media (max-width: 700px) {
+
+  .navbar-container {
+    min-height: 70px;
+
+    gap: 18px;
+  }
+
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+
+  .navbar-links {
+    gap: 18px;
+  }
+
+  .navbar-actions {
+    gap: 12px;
+  }
+
+  .navbar-login,
+  .navbar-login-button {
+    font-size: 0.65rem;
+  }
+
+  .navbar-cart {
+    min-width: 70px;
+    height: 38px;
+  }
+
+  .cart-label {
+    display: none;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .navbar-container {
+    width: 94%;
+
+    gap: 12px;
+  }
+
+  .navbar-links {
+    gap: 14px;
+  }
+
+  .navbar-link {
+    font-size: 0.65rem;
+
+    letter-spacing: 0.8px;
+  }
+
+  .navbar-actions {
+    gap: 8px;
+  }
+
+  .navbar-login,
+  .navbar-login-button {
+    display: none;
+  }
+
+}
